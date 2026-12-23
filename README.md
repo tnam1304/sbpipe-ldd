@@ -1,6 +1,6 @@
 # sbpipe — Linux Character Device Pipe Driver
 
-Bài tập lớn cuối học phần môn **Lập trình điều khiển thiết bị** (UET-VNU).
+Bài tập lớn cuối học phần môn **Lập trình điều khiển thiết bị** .
 
 ## Cấu trúc thư mục
 - `driver/`: Mã nguồn kernel module `sbpipe.c`, bản đối chứng bỏ lock `sbpipe_buggy.c`, và `Makefile`.
